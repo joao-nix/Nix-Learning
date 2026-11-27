@@ -1,2 +1,15 @@
-# Nix-Learning
-Um repositório para registrar cada conceito aprendido, cada exercício resolvido e cada pequena conquista.
+# Nix Learning 🐍
+
+Meu repositório pessoal de estudos em
+programação e desenvolvimento de software.
+
+## Linguagens
+
+- Python
+- Java
+- C
+
+## Objetivo
+
+Construir uma base sólida em programação,
+algoritmos e engenharia de software.
