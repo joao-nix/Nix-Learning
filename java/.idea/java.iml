@@ -3,6 +3,7 @@
   <component name="NewModuleRootManager" inherit-compiler-output="true">
     <exclude-output />
     <content url="file://$MODULE_DIR$">
+      <sourceFolder url="file://$MODULE_DIR$/exercicios/funções matematicas exercicio 04" isTestSource="true" />
       <excludeFolder url="file://$MODULE_DIR$/exercicios" />
       <excludeFolder url="file://$MODULE_DIR$/exercicios/funções matematicas exercicio 02/Main.java" />
     </content>
