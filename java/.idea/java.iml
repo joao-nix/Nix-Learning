@@ -4,7 +4,7 @@
     <exclude-output />
     <content url="file://$MODULE_DIR$">
       <excludeFolder url="file://$MODULE_DIR$/exercicios" />
-      <excludeFolder url="file://$MODULE_DIR$/exercicios/funções matematicas exercicio 02/Main.java" />
+      <excludeFolder url="file://$MODULE_DIR$/exercicios/04 Funções matematicas/funções matematicas exercicio 02/Main.java" />
     </content>
     <orderEntry type="inheritedJdk" />
     <orderEntry type="sourceFolder" forTests="false" />
