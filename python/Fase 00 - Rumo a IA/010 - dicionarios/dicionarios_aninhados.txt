@@ -1,0 +1,45 @@
+#serve para armazenar informações de varios estudantes, por exemplo:
+estudantes = {
+    "Carlos": {
+        "idade": 20,
+        "curso": "Sistemas de Informação",
+        "nota": 8.5
+    },
+    "Mariana": {
+        "idade": 21,
+        "curso": "Engenharia",
+        "nota": 9.2
+    },
+    "João": {
+        "idade": 18,
+        "curso": "Sistemas de Informação",
+        "nota": 9.5
+    }
+}
+
+#para acessar as informações:
+print(estudantes["Carlos"]["idade"]) #20
+#é como se fosse uma matriz onde vc chama a matriz e coloca seus dois indices
+
+
+#modificando informações
+estudantes["Carlos"]["nota"] = 9.0
+
+
+#adicionando
+estudantes["Carlos"]["cidade"] = "Americana"
+
+estudantes["Pedro"] = {
+    "idade": 19,
+    "curso": "Ciência da Computação",
+    "nota": 7.8
+}
+
+
+#percorrendo com for
+
+for nome, dados in estudantes.items():
+    print(f"Estudante: {nome}")
+    print(f"Idade: {dados['idade']}")
+    print(f"Curso: {dados['curso']}")
+    print(f"Nota: {dados['nota']}")
