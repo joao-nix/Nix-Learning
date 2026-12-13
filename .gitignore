@@ -1,0 +1,18 @@
+# IDEs e editores
+.idea/
+.vscode/
+*.iml
+
+# Java compilado
+out/
+*.class
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
